@@ -28,7 +28,7 @@ if (!/^https?:\/\//.test(SITE)) {
 const today = new Date().toISOString().slice(0, 10);
 
 const c = await import(pathToFileURL(path.join(root, 'src/data/content.js')).href);
-const { person, seo, proof, atAGlance, capabilities, production, openSource, showcase, demos, experience, skills, education, languages } = c;
+const { person, seo, proof, atAGlance, capabilities, production, openSource, showcase, editions, writing, demos, experience, skills, education, languages } = c;
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
@@ -220,7 +220,7 @@ ${list(education.map((e) => `${esc(e.title)}, ${esc(e.place)}, ${esc(e.year)}`))
 
 const projectsBody = `
 <h1>Projects and systems</h1>
-<p class="lede">What ${esc(person.name)} has built: three enterprise platforms for an employer and the release security behind them, four open-source applications and public showcases of the private systems.</p>
+<p class="lede">What ${esc(person.name)} has built: three enterprise platforms for an employer and the release security behind them, four open-source applications and public showcases of the private systems, plus the company-neutral MIT-licensed editions of those platforms and the technical notes written from them.</p>
 <h2>Enterprise platforms (employer systems, private source)</h2>
 ${production.map((p) => `<h3>${esc(p.title)}</h3><p class="meta">${esc(p.tag)} · ${esc(p.stack.join(', '))}</p><p>${esc(p.summary)}</p>${list(p.points.map(esc))}${chips(p.facts)}`).join('\n')}
 <h2>${esc(openSource.title)}</h2>
@@ -230,6 +230,12 @@ ${openSource.links.map((l) => `<h3><a href="${esc(l.url)}">${esc(l.label)}</a></
 <h2>${esc(showcase.title)}</h2>
 <p>${esc(showcase.summary)}</p>
 ${list(showcase.links.map((l) => `<a href="${esc(l.url)}">${esc(l.name)} (${esc(l.kind)})</a>: ${esc(l.note)} <a href="${esc(l.demo)}">Live demo</a>`))}
+<h2>${esc(editions.title)}</h2>
+<p>${esc(editions.summary)}</p>
+${list(editions.links.map((l) => `<a href="${esc(l.url)}">${esc(l.name)} (${esc(l.kind)})</a>: ${esc(l.note)} ${esc(l.facts.join(', '))}.`))}
+<h2>${esc(writing.title)}</h2>
+<p>${esc(writing.summary)}</p>
+${list(writing.links.map((l) => `<a href="${esc(l.url)}">${esc(l.title)}</a>: ${esc(l.note)}`))}
 <h2>Live demos</h2>
 <p>Company-neutral editions on demo data; they run on one machine, so one may occasionally be offline.</p>
 ${list(demos.map((d) => `<a href="${esc(d.url)}">${esc(d.name)}</a> (${esc(d.kind)}): ${esc(d.note)}`))}`;
@@ -274,6 +280,11 @@ write('projects.html', plainPage({
                         position: openSource.links.length + i + 1,
                         item: { '@type': 'CreativeWork', name: `${l.name} showcase`, description: l.note, url: l.url, author: id('person') },
                     })),
+                    ...editions.links.map((l, i) => ({
+                        '@type': 'ListItem',
+                        position: openSource.links.length + showcase.links.length + i + 1,
+                        item: { '@type': 'SoftwareSourceCode', name: `${l.name} (${l.kind})`, description: l.note, codeRepositoryUrl: l.url, programmingLanguage: 'TypeScript', license: 'https://opensource.org/license/mit', author: id('person') },
+                    })),
                 ],
             },
         },
@@ -302,6 +313,8 @@ Based in ${person.location}. Contact: ${person.email}. Open to: ${atAGlance.find
 ## Code and profiles
 ${openSource.links.map((l) => `- [${l.label}](${l.url}): ${l.note}`).join('\n')}
 ${showcase.links.map((l) => `- [${l.name} showcase](${l.url}): ${l.note} Source is private; access on request.`).join('\n')}
+${editions.links.map((l) => `- [${l.name}, open-source edition (${l.kind})](${l.url}): ${l.note} MIT licence.`).join('\n')}
+${writing.links.map((l) => `- [${l.title}](${l.url}): ${l.note}`).join('\n')}
 - [GitHub](${person.github})
 - [LinkedIn](${person.linkedin})
 
@@ -334,6 +347,16 @@ ${production.map((p) => `### ${p.title}\n${p.summary}\n${p.points.map((x) => `- 
 ${openSource.summary}
 
 ${openSource.links.map((l) => `### [${l.label}](${l.url})\n${l.summary}\n${l.points.map((x) => `- ${x}`).join('\n')}\n- Built with: ${l.stack.join(', ')}`).join('\n\n')}
+
+## ${editions.title}
+${editions.summary}
+
+${editions.links.map((l) => `### [${l.name} (${l.kind})](${l.url})\n${l.note}\n${l.facts.map((f) => `- ${f}`).join('\n')}`).join('\n\n')}
+
+## ${writing.title}
+${writing.summary}
+
+${writing.links.map((l) => `### [${l.title}](${l.url})\n${l.note}`).join('\n\n')}
 
 ## Experience
 ${experience.map((e) => `### ${e.role}, ${e.org} (${e.period}, ${e.place})\n${e.points.map((p) => `- ${p}`).join('\n')}`).join('\n\n')}

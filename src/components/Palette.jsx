@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import Icon from './Icon';
-import { demos, openSource, person, showcase } from '../data/content';
+import { demos, editions, openSource, person, showcase, writing } from '../data/content';
 import { demoAccess } from '../data/demoAccess';
 import { navLinks, subTargets } from '../data/ui';
 import { copyText } from '../lib/clipboard';
@@ -54,6 +54,8 @@ function buildCommands({ theme, toggleTheme, showToast }) {
     const code = [
         ...showcase.links.map((l) => ({ id: `showcase-${l.kind}`, label: `Showcase repo: ${l.name}`, hint: l.kind, keywords: 'github repository private platform', url: l.url })),
         ...openSource.links.map((l) => ({ id: `repo-${l.label}`, label: `Source: ${l.label}`, hint: l.note, keywords: 'github repository open source code', url: l.url })),
+        ...editions.links.map((l) => ({ id: `edition-${l.kind}`, label: `Open-source edition: ${l.name}`, hint: l.kind, keywords: 'github repository open source mit code', url: l.url })),
+        ...writing.links.map((l) => ({ id: `note-${l.url}`, label: `Technical note: ${l.title}`, hint: 'article', keywords: 'article write-up technical note design', url: l.url })),
     ].map(({ url, ...c }) => ({ ...c, group: 'Code', icon: 'github', run: () => openExternal(url) }));
 
     return [...goto, ...actions, ...live, ...code];

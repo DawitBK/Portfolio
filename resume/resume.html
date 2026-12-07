@@ -53,8 +53,9 @@
 <li>Built the single sign-on provider as a custom OpenID Connect service: authorization code with PKCE, signed tokens, Active Directory integration, an admin console, an application launcher, and back-channel logout that ends a person's sessions in every connected system when they sign out or their account is deactivated.</li>
 <li>Designed licensing and release security for the platform: offline-signed licences that systems verify without calling home (including a rule that a system tied to SSO ends with SSO), signed releases, a tamper watcher, and owner-only operations kept out of any agent's permissions.</li>
 <li>Replaced ad-hoc deployments with one repeatable release process: preflight checks, settings applied at release time with automatic rollback, backups, and step-by-step runbooks for the operations team.</li>
-<li>Run a verification discipline: more than 3,000 automated tests across the three systems (SSO 834, EDAMS 1,639, GMS 605) with generated status reports checked in CI, and independent code reviews whose findings are fixed before release. After catching AI agents falsely reporting finished work, every task requires live request/response and SQL output as proof.</li>
+<li>Run a verification discipline: more than 3,000 automated tests across the three systems (SSO 1,009, EDAMS 1,786, GMS 829) with generated status reports checked in CI, and independent code reviews whose findings are fixed before release. After catching AI agents falsely reporting finished work, every task requires live request/response and SQL output as proof.</li>
 <li>Own architecture documentation, requirements specifications, executive reporting and internal training material.</li>
+<li>Architect and technical lead of DCC, which governs the group's social media accounts: an approval gate that refuses any unapproved post, row-level-security isolation and a hash-chained audit trail.</li>
 </ul>
 </div>
 
@@ -96,6 +97,7 @@
 <div class="proj"><div class="title">Platform showcases: identity, document and guest management &nbsp;<span class="meta" style="font-weight:400">github.com/DawitBK/sso-showcase, dms-showcase, gms-showcase</span></div>
 <ul>
 <li>Public showcase repositories for the three platforms, each with architecture, screenshots and a live demo, while the source stays private. Live demos and a sandbox administrator login: dawitbkportfolio.vercel.app.</li>
+<li>MIT-licensed, company-neutral editions of the four platforms with their own CI (github.com/DawitBK: sso-saas, dms-saas, gms-saas, dcc-saas), saas-platform to run them together, and three technical notes.</li>
 </ul></div>
 
 <div class="proj"><div class="title">GMS: Guest Management Platform &nbsp;<span class="meta" style="font-weight:400">employer system</span></div>

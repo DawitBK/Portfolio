@@ -14,6 +14,7 @@ export const navLinks = [
 export const subTargets = [
     { id: 'access', label: 'Demo login' },
     { id: 'showcases', label: 'Platform showcases' },
+    { id: 'editions', label: 'Open-source editions' },
     { id: 'skills', label: 'Skills explorer' },
 ];
 

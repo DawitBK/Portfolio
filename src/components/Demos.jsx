@@ -3,6 +3,7 @@ import Reveal from './Reveal';
 import SectionHead from './SectionHead';
 import DemoAccess from './DemoAccess';
 import Showcase from './Showcase';
+import Editions from './Editions';
 import DemoStatus from './DemoStatus';
 import { demos, sections } from '../data/content';
 import { demoAccess } from '../data/demoAccess';
@@ -59,6 +60,7 @@ const Demos = () => (
             <DemoStatus />
             <DemoAccess />
             <Showcase />
+            <Editions />
 
             <Reveal className="mt-16 flex flex-col items-start justify-between gap-2 sm:flex-row sm:items-end sm:gap-4 md:mt-20">
                 <h3 className="font-serif text-4xl leading-[1.08] md:text-5xl">All demos</h3>
