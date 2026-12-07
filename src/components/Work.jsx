@@ -60,7 +60,7 @@ const Work = () => (
 
             <ul className="mt-14 grid grid-cols-1 gap-4 md:mt-16 md:gap-5 lg:grid-cols-2">
                 {production.map((item, i) => (
-                    <Reveal as="li" key={item.title} delay={(i % 2) * 80}>
+                    <Reveal as="li" key={item.title} delay={(i % 2) * 80} className={i === production.length - 1 && production.length % 2 === 1 ? 'lg:col-span-2' : ''}>
                         <article className="spot card group relative flex h-full flex-col clip p-6 transition-transform duration-300 hover:-translate-y-1 md:p-8">
                             <div aria-hidden="true" className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent/70 to-transparent opacity-60 transition-opacity group-hover:opacity-100" />
                             <p className="inline-flex w-fit items-center gap-2 rounded-full border border-line bg-sunken/70 px-3 py-1 font-mono text-[0.68rem] uppercase leading-snug tracking-wider text-muted">
