@@ -1,13 +1,13 @@
 export const person = {
     name: 'Dawit Bayou Kassie',
-    role: 'Solutions Architect & Full-Stack Engineer',
+    role: 'Senior Full-Stack Engineer & Solutions Architect',
     location: 'Addis Ababa, Ethiopia',
     email: 'dawitbk01@gmail.com',
     phone: '+251 921 640 101',
     github: 'https://github.com/DawitBK',
     linkedin: 'https://www.linkedin.com/in/dawit-b-kassie',
     resume: '/Dawit-Bayou-Kassie-Resume.pdf',
-    lead: 'I design, build and run the systems a company depends on, such as identity, records, access and ERP, from the first requirement to a supported live service. I leave behind the tests, runbooks and decision records that let someone else run them.',
+    lead: 'I design, build and run the systems a company depends on, such as identity, records, access and ERP, from the first requirement to a supported live service. I leave behind the tests, runbooks and decision records that let someone else run them, and I train the engineers who will, including bringing a whole company to agentic, AI-assisted development.',
 };
 
 export const headline = ['Systems whose', 'guarantees can be', 'checked.'];
@@ -21,15 +21,17 @@ export const heroGuarantees = [
 
 export const atAGlance = [
     ['Based in', 'Addis Ababa, Ethiopia'],
-    ['Focus', 'Identity, ERP and business systems, multi-tenant SaaS, internal platforms'],
+    ['Focus', 'Identity, ERP and business systems, multi-tenant SaaS, internal platforms, and bringing engineering teams to agentic development'],
     ['Stack', 'NestJS, TypeScript, PostgreSQL, Next.js, Docker'],
-    ['Open to', 'Senior engineering, architecture and technical lead roles. Addis Ababa or remote.'],
+    ['Open to', 'Senior and staff engineering, architecture and technical lead roles, including AI-focused teams. Remote, relocation or Addis Ababa.'],
 ];
 
 export const proof = [
-    { value: '3,000+', label: 'automated tests across three enterprise systems' },
-    { value: '3', label: 'enterprise platforms, from requirements to release' },
+    { value: '4,000+', label: 'automated tests across three enterprise systems' },
+    { value: '4', label: 'enterprise platforms, from requirements to release' },
+    { value: '6', label: 'developers trained in a modern TypeScript stack and agentic development' },
     { value: '4', label: 'open-source applications on one shared stack' },
+    { value: '2', label: 'fixes merged into Sequelize and NestJS Config' },
     { value: '3+', label: 'years shipping production systems' },
 ];
 
@@ -84,7 +86,7 @@ export const capabilities = [
     },
     {
         title: 'Applied AI',
-        body: 'LLM integration with tenant-scoped tool calling, document summaries and metadata extraction, and policy controls on what a model may see and do. I design retrieval-augmented search on pgvector and full-text search, and agentic features where only a person approves outcomes. I direct AI coding agents under evidence-based review.',
+        body: 'LLM integration with tenant-scoped tool calling, document summaries and metadata extraction, and policy controls on what a model may see and do. I design retrieval-augmented search on pgvector and full-text search, and agentic features where only a person approves outcomes. I direct AI coding agents under evidence-based review, and I trained a team on agentic development, context and prompt engineering, token management, loop engineering, RAG system design and running local models on Ollama and LM Studio.',
     },
     {
         title: 'DevOps and release engineering',
@@ -92,11 +94,11 @@ export const capabilities = [
     },
     {
         title: 'Quality engineering',
-        body: 'Every stated guarantee has a test named for it: unit, integration against real PostgreSQL, and end-to-end in real browsers, enforced in CI before anything ships. Independent code reviews follow, and I fix what they find. Three employer systems carry over 3,000 tests between them.',
+        body: 'Every stated guarantee has a test named for it: unit, integration against real PostgreSQL, and end-to-end in real browsers, enforced in CI before anything ships. Independent code reviews follow, and I fix what they find. Three employer systems carry over 4,000 tests between them.',
     },
     {
         title: 'Technical leadership',
-        body: 'I work as part of a team and help build one: I write the BRD, FRS and TDD, report to executives, and train the people who operate the result. I direct engineers and AI coding agents, set the review standard, mentor teammates and learn from them, and keep decisions in writing so a team can carry on without me.',
+        body: 'I build teams as well as systems. I trained six developers who were pasting code from a chat window into a modern TypeScript stack (Node, Express, NestJS, React, Next.js and PostgreSQL) and into agentic development, and I moved the company to Claude, from the finance team and the CTO up to the CEO. I write the BRD, FRS and TDD, report to executives, set the review standard and keep decisions in writing, so a team can carry on without me.',
     },
 ];
 
@@ -119,7 +121,7 @@ export const lifecycle = [
     {
         stage: 'Verify',
         practice: 'A test pyramid: unit tests, integration tests against real PostgreSQL and end-to-end tests in a real browser, with a test named for each guarantee. CI gates stop a merge on failing tests or audit findings. Independent reviewers look for what I missed, and I fix what they find.',
-        produces: '3,000+ automated tests, generated test reports',
+        produces: '4,000+ automated tests, generated test reports',
     },
     {
         stage: 'Release',
@@ -158,7 +160,7 @@ export const production = [
             'Licences are signed offline and verified without calling home, and a system tied to single sign-on stops when single sign-on does.',
         ],
         stack: ['Node.js', 'Express', 'TypeScript', 'PostgreSQL', 'Next.js', 'OpenID Connect'],
-        facts: ['1,009 automated tests', 'Back-channel logout', 'Offline-signed licences', 'Signed releases, tamper watcher'],
+        facts: ['1,032 automated tests', 'Back-channel logout', 'Offline-signed licences', 'Signed releases, tamper watcher'],
     },
     {
         title: 'Document and records platform',
@@ -170,7 +172,7 @@ export const production = [
             'Fifty-three permissions across seven roles with per-document access rules; audit logs are hash-chained so an edit shows, and files are encrypted at rest with AES-256-GCM.',
         ],
         stack: ['Node.js', 'Express', 'TypeScript', 'Next.js', 'PostgreSQL', 'MinIO', 'Redis', 'BullMQ', 'Meilisearch'],
-        facts: ['1,786 automated tests', '53 permissions, 7 roles', 'Hash-chained audit', 'Legal hold and retention'],
+        facts: ['2,118 automated tests', '53 permissions, 7 roles', 'Hash-chained audit', 'Legal hold and retention'],
     },
     {
         title: 'Guest management platform',
@@ -182,7 +184,7 @@ export const production = [
             'Taken through QA and UAT to a live deployment behind an Apache reverse proxy, and I trained the IT staff who operate it.',
         ],
         stack: ['Node.js', 'Express', 'TypeScript', 'Next.js', 'PostgreSQL', 'Redis', 'BullMQ', 'WebSockets', 'Docker'],
-        facts: ['829 automated tests', '7 roles', 'Real-time WebSockets', 'IT staff trained'],
+        facts: ['862 automated tests', '7 roles', 'Real-time WebSockets', 'IT staff trained'],
     },
     {
         title: 'Release and licensing security',
@@ -316,21 +318,25 @@ export const writing = {
 
 export const experience = [
     {
-        role: 'Solutions Architect & Full Stack Engineer',
+        role: 'Senior Full-Stack Engineer & Solutions Architect',
         org: 'A multi-sector conglomerate',
-        period: '2026 to present',
-        start: '2026',
+        period: 'March 2026 to present',
+        start: '2026-03',
         end: null,
         place: 'Addis Ababa, on-site',
         points: [
-            'Lead architecture and delivery for four internal platforms (identity, records, visitors and retail ERP), directing engineers and AI coding agents.',
+            'Lead architecture and delivery for the group\'s internal platforms (identity, records, visitors and social media governance), directing engineers and AI coding agents. Platform lead for the solutions development department.',
+            'Moved the department from copy-and-paste coding with a public chatbot to modern, agent-assisted engineering. I trained its six developers in the TypeScript, Node, React, Express, NestJS, Next.js and PostgreSQL stack, then in agentic development, context engineering, prompt engineering, token management and loop engineering, in wiring AI into the systems we build, in RAG system design and in running local models with Ollama and LM Studio.',
+            'Introduced Claude to the company and trained its adoption, from the finance team and the CTO up to the CEO. People across the group now work with it daily, and I direct the department\'s AI-assisted work under written rules that forbid claiming success without running the code.',
             'Built the single sign-on provider as a custom OpenID Connect service: authorization code with PKCE, signed tokens, Active Directory integration, an admin console, an application launcher, and back-channel logout that ends a person\'s sessions in every connected system when they sign out or their account is deactivated.',
             'Designed licensing and release security for the platform: offline-signed licences that systems verify without calling home, signed releases, a tamper watcher, and owner-only operations kept out of any agent\'s permissions.',
             'Own the full lifecycle: requirements, design, build, verification, release and operator training, with preflight checks, signed releases and automatic rollback.',
-            'Built three of the platforms to a tested standard (1,009, 1,786 and 829 automated tests) and introduced independent code reviews, with every finding fixed. After catching AI agents reporting work that never happened, every task requires live request and response or SQL output as proof.',
+            'Built three of the platforms to a tested standard (1,032, 2,118 and 862 automated tests) and introduced independent code reviews, with every finding fixed. After catching AI agents reporting work that never happened, every task requires live request and response or SQL output as proof.',
             'Took the guest platform through QA and UAT to a live deployment on the company\'s own server, and trained the IT staff who run it.',
-            'Write the requirements (BRD, FRS), technical design documents, executive reports and training material.',
-            'Architect and technical lead of DCC, the platform that governs the group\'s official social media accounts, built with a small team: I own the architecture, its eleven decision records and the platform foundation (identity, tenancy, audit), and the approval gate that refuses any post nobody approved.',
+            'Write the requirements (BRD, FRS), technical design documents, executive reports and training material: 79 training files and eight recorded guide videos (about ten hours) for the people who operate the systems.',
+            'Designed and architected KUP, the group integration programme the CTO proposed as one unified portal: a 17-file engineering plan of about 256 developer-weeks whose first slice (machine identity, a role claim, an identity event feed and a shared SDK) is built and tested. It is in development.',
+            'Took over the point-of-sale and e-invoice integration with Microsoft Dynamics 365 when the previous owner left, and built a simulation lab that proves each technical choice with 27 passing checks. It is in progress, not live.',
+            'Architect and technical lead of DCC, the platform that governs the group\'s official social media accounts, built with a small team of developers I trained and review (in testing): I own the architecture, its eleven decision records and the platform foundation (identity, tenancy, audit), and the approval gate that refuses any post nobody approved.',
             'Publish company-neutral, MIT-licensed editions of the identity, document, guest and social media platforms on GitHub, generated from the private source by one script that builds only from committed code, with each edition\'s tests and CI run before it is published.',
             'Run all of them together from one Docker Compose repository, and write up the hardest design problems (single sign-on for a system that owns its sessions, licensing that cannot lock anyone out, restoring encrypted files) as technical notes anyone can check against the code.',
         ],
@@ -371,7 +377,8 @@ export const skills = [
     ['DevOps and delivery', 'Git workflows, CI/CD with GitHub Actions and GitLab, Docker, Kubernetes, Terraform, AWS, Azure, Nginx, Apache, Linux, Windows Server, monitoring'],
     ['Identity and security', 'OpenID Connect, OAuth 2.0, PKCE, Active Directory, RBAC, JWT, AES-256-GCM, OWASP practice'],
     ['Architecture', 'Multi-tenant SaaS, event-driven design, transactional outbox, Domain-Driven and Clean Architecture, decision records, threat modelling'],
-    ['Applied AI', 'LLM integration, retrieval-augmented search, agentic systems, policy controls, AI-assisted development with evidence-based review'],
+    ['Applied AI', 'LLM integration, retrieval-augmented search and RAG system design, agentic systems, context and prompt engineering, token management, loop engineering, local models (Ollama, LM Studio), policy controls, AI-assisted development with evidence-based review'],
+    ['Leadership and teaching', 'Training developers in modern TypeScript engineering and agentic development, code review as teaching, onboarding a company to AI tools, architecture decision records, training material and recorded guides'],
 ];
 
 export const education = [
@@ -386,13 +393,13 @@ export const languages = 'English (fluent) and Amharic (native)';
 // written twice.
 export const seo = {
     title: 'Dawit Bayou Kassie · Software Engineer in Addis Ababa, Ethiopia',
-    description: 'Software engineer and solutions architect in Addis Ababa, Ethiopia: NestJS, TypeScript, PostgreSQL, single sign-on, ERP and multi-tenant SaaS. Open to senior roles.',
+    description: 'Senior full-stack engineer and solutions architect in Addis Ababa, Ethiopia: NestJS, TypeScript, PostgreSQL, single sign-on, ERP, multi-tenant SaaS and agentic AI engineering. Open to senior and staff roles.',
     countryCode: 'ET',
     summary:
-        'Dawit Bayou Kassie is a software engineer and solutions architect based in Addis Ababa, Ethiopia. He designs, builds and runs identity, records, access and ERP systems on NestJS, TypeScript and PostgreSQL, and is open to senior engineering, architecture and technical lead roles in Addis Ababa or remote.',
+        'Dawit Bayou Kassie is a senior full-stack engineer and solutions architect based in Addis Ababa, Ethiopia. He designs, builds and runs identity, records, access and ERP systems on NestJS, TypeScript and PostgreSQL, trained the company\'s developers in a modern TypeScript stack and agentic AI-assisted development, and is open to senior and staff engineering, architecture and technical lead roles, remote or relocating.',
     topics: [
         'Software engineering', 'Solutions architecture', 'NestJS', 'TypeScript', 'Node.js', 'PostgreSQL', 'Next.js', 'React', 'OpenID Connect',
-        'Single sign-on', 'Multi-tenant SaaS', 'ERP', 'Odoo', 'Docker', 'DevOps', 'Applied AI',
+        'Single sign-on', 'Multi-tenant SaaS', 'ERP', 'Odoo', 'Docker', 'DevOps', 'Applied AI', 'Agentic engineering', 'RAG', 'Technical leadership',
     ],
     spoken: [
         { name: 'English', code: 'en', level: 'fluent' },

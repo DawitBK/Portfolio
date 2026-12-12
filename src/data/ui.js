@@ -29,7 +29,7 @@ export const capabilityMeta = {
     'Identity and security engineering': { icon: 'shield', groups: ['Secure', 'Build'], tags: ['OpenID Connect', 'PKCE', 'Active Directory', 'AES-256-GCM'] },
     'Applied AI': { icon: 'sparkle', groups: ['Build', 'Design'], tags: ['pgvector', 'Full-text search', 'Tool calling', 'Policy controls'] },
     'DevOps and release engineering': { icon: 'terminal', groups: ['Deliver'], tags: ['GitHub Actions', 'Docker', 'Kubernetes', 'Terraform'] },
-    'Quality engineering': { icon: 'verify', groups: ['Deliver', 'Secure'], tags: ['Unit', 'Integration', 'End-to-end', '3,000+ tests'] },
+    'Quality engineering': { icon: 'verify', groups: ['Deliver', 'Secure'], tags: ['Unit', 'Integration', 'End-to-end', '4,000+ tests'] },
     'Technical leadership': { icon: 'people', groups: ['Lead', 'Deliver'], tags: ['BRD, FRS, TDD', 'Executive reports', 'Team building', 'Training', 'Code review'] },
 };
 
