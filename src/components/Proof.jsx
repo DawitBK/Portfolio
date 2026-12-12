@@ -65,7 +65,7 @@ const Stat = ({ value, label }) => {
 const Proof = () => (
     <section className="relative border-y border-line bg-sunken/60 py-12 md:py-16" aria-label="In numbers">
         <div className="container-page">
-            <dl className="grid grid-cols-2 gap-3 md:gap-5 lg:grid-cols-4">
+            <dl className="grid grid-cols-2 gap-3 md:gap-5 lg:grid-cols-3">
                 {proof.map(({ value, label }) => (
                     <Stat key={label} value={value} label={label} />
                 ))}

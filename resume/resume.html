@@ -26,11 +26,11 @@
 </head>
 <body>
 <h1>Dawit Bayou Kassie</h1>
-<div class="role">Solutions Architect, Full-Stack, Cloud &amp; DevOps Engineer</div>
+<div class="role">Senior Full-Stack Engineer &middot; Solutions Architect &middot; Platform &amp; DevOps</div>
 <div class="contact">Addis Ababa, Ethiopia &middot; +251 921 640 101 &middot; dawitbk01@gmail.com<br>linkedin.com/in/dawit-b-kassie &middot; github.com/DawitBK</div>
 
 <h2>Professional summary</h2>
-<p style="margin:0">Solutions architect and full-stack engineer with three-plus years building production systems: multi-tenant SaaS, enterprise internal platforms, centralized identity and ERP on Odoo. Strongest in Node.js, NestJS, TypeScript and PostgreSQL, with working range from UI/UX and frontend to CI/CD, cloud and applied AI. Known for making correctness checkable: rules enforced in the database, a test that proves each guarantee, and runbooks an operations team can follow. Owns projects end to end, from BRD/FRS/TDD authorship and architecture through build, deployment and verification, directing a mix of engineers and AI coding agents. A team worker: helps build teams, trains the people who operate and extend the systems, and learns from the people around them. BSc in Electrical &amp; Computer Engineering.</p>
+<p style="margin:0">Senior full-stack engineer and solutions architect with three-plus years building production systems: multi-tenant SaaS, enterprise internal platforms, centralized identity and ERP on Odoo. Strongest in Node.js, NestJS, TypeScript and PostgreSQL, with working range from UI/UX and frontend to CI/CD, cloud and applied AI. Known for making correctness checkable: rules enforced in the database, a test that proves each guarantee, and runbooks an operations team can follow. Owns projects end to end, from BRD/FRS/TDD authorship and architecture through build, deployment and verification, directing a mix of engineers and AI coding agents. Builds teams as well as systems: trained the company's developers in a modern TypeScript stack and in agentic, AI-assisted development, and moved the company to Claude from the finance team to the CEO. BSc in Electrical &amp; Computer Engineering.</p>
 
 <h2>Technical skills</h2>
 <div class="skills">
@@ -41,21 +41,27 @@
 <p><b>ERP &amp; business systems:</b> Odoo (custom addons, OpenID Connect integration), ERPNext customisation, custom ERP design: inventory, double-entry accounting, procurement, manufacturing operations, approval workflows, reports</p>
 <p><b>Data:</b> PostgreSQL (triggers, RLS, constraints, migrations), Drizzle, Prisma, TypeORM, Sequelize, MySQL, MongoDB, Redis, Meilisearch, pgvector</p>
 <p><b>Cloud &amp; DevOps:</b> Git branching and code-review workflows, Docker, GitHub Actions, GitLab CI/CD, Nginx and Apache reverse proxies, Linux and Windows Server operations, backup and restore drills, Terraform, Kubernetes, AWS, Azure, Prometheus, Grafana</p>
-<p><b>Applied AI:</b> LLM integration, RAG and semantic search, agentic system design, AI-assisted development (Claude, Codex, Cursor) with proof-based verification</p>
+<p><b>Applied AI:</b> LLM integration, RAG system design and semantic search, agentic systems, context and prompt engineering, token management, loop engineering, local models (Ollama, LM Studio), AI-assisted development (Claude, Codex, Cursor) with proof-based verification</p>
+<p><b>Leadership:</b> training developers, code review as teaching, onboarding a company to AI tools, architecture decision records, training material and recorded guides</p>
 </div>
 
 <h2>Professional experience</h2>
 
 <div class="job">
-<div class="head"><span>Solutions Architect &amp; Full Stack Engineer &nbsp;<span class="org">Kerchanshe Group</span></span><span class="meta">2026 &ndash; Present &middot; Addis Ababa</span></div>
+<div class="head"><span>Senior Full-Stack Engineer &amp; Solutions Architect &nbsp;<span class="org">Kerchanshe Group</span></span><span class="meta">Mar 2026 &ndash; Present &middot; Addis Ababa</span></div>
 <ul>
-<li>Lead architecture and delivery of the group's internal platform: a document and records system (EDAMS), a guest management system, a retail ERP and a central single sign-on service, coordinating engineers and AI coding agents.</li>
+<li>Lead architecture and delivery of the group's internal platform: a central single sign-on service, a document and records system (EDAMS), a guest management system and a social media governance platform, directing engineers and AI coding agents; platform lead for the solutions development department.</li>
+<li>Moved the department from copy-and-paste coding with a public chatbot to modern, agent-assisted engineering. Trained its six developers in the TypeScript, Node, React, Express, NestJS, Next.js and PostgreSQL stack, then in agentic development, context and prompt engineering, token management, loop engineering, wiring AI into the systems we build, RAG system design and running local models with Ollama and LM Studio.</li>
+<li>Introduced Claude to the company and trained its adoption, from the finance team and the CTO up to the CEO; people across the group now use it daily. Set written rules for AI coding tools that forbid claiming success without running the code.</li>
 <li>Built the single sign-on provider as a custom OpenID Connect service: authorization code with PKCE, signed tokens, Active Directory integration, an admin console, an application launcher, and back-channel logout that ends a person's sessions in every connected system when they sign out or their account is deactivated.</li>
 <li>Designed licensing and release security for the platform: offline-signed licences that systems verify without calling home (including a rule that a system tied to SSO ends with SSO), signed releases, a tamper watcher, and owner-only operations kept out of any agent's permissions.</li>
 <li>Replaced ad-hoc deployments with one repeatable release process: preflight checks, settings applied at release time with automatic rollback, backups, and step-by-step runbooks for the operations team.</li>
-<li>Run a verification discipline: more than 3,000 automated tests across the three systems (SSO 1,009, EDAMS 1,786, GMS 829) with generated status reports checked in CI, and independent code reviews whose findings are fixed before release. After catching AI agents falsely reporting finished work, every task requires live request/response and SQL output as proof.</li>
+<li>Run a verification discipline: more than 4,000 automated tests across the three systems (SSO 1,032, EDAMS 2,118, GMS 862) with generated status reports checked in CI, and independent code reviews whose findings are fixed before release. After catching AI agents falsely reporting finished work, every task requires live request/response and SQL output as proof.</li>
 <li>Own architecture documentation, requirements specifications, executive reporting and internal training material.</li>
-<li>Architect and technical lead of DCC, which governs the group's social media accounts: an approval gate that refuses any unapproved post, row-level-security isolation and a hash-chained audit trail.</li>
+<li>Architect and technical lead of DCC (in testing), which governs the group's social media accounts, built with a team of developers I trained and review: an approval gate that refuses any unapproved post, row-level-security isolation and a hash-chained audit trail.</li>
+<li>Designed and architected KUP, the group integration programme the CTO proposed as one unified portal: a 17-file engineering plan of about 256 developer-weeks whose first slice (machine identity, role claim, identity event feed, shared SDK) is built and tested; in development.</li>
+<li>Took over the point-of-sale and e-invoice integration with Microsoft Dynamics 365 when the previous owner left, and built a simulation lab that proves each technical choice (27 checks passing); in progress.</li>
+<li>Wrote training material for the people who operate the systems: 79 files and eight recorded guides of about ten hours.</li>
 </ul>
 </div>
 
