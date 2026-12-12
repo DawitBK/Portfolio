@@ -32,7 +32,7 @@ export const proof = [
     { value: '6', label: 'developers trained in a modern TypeScript stack and agentic development' },
     { value: '4', label: 'open-source applications on one shared stack' },
     { value: '2', label: 'fixes merged into Sequelize and NestJS Config' },
-    { value: '3+', label: 'years shipping production systems' },
+    { value: '4+', label: 'years shipping production systems' },
 ];
 
 export const sections = {
@@ -342,11 +342,11 @@ export const experience = [
         ],
     },
     {
-        role: 'Web Developer',
+        role: 'Web Developer and Visual Designer',
         org: 'Edge Communication Technologies P.L.C',
-        period: 'Sep to Oct 2025',
-        start: '2025-09',
-        end: '2025-10',
+        period: 'Jan 2025 to Feb 2026',
+        start: '2025-01',
+        end: '2026-02',
         place: 'Addis Ababa, on-site',
         points: [
             'Built and maintained responsive corporate platforms and internal business applications for public-facing and operational use.',
@@ -355,11 +355,25 @@ export const experience = [
         ],
     },
     {
+        role: 'Electrical & Computer Engineer',
+        org: 'MK Group',
+        period: 'Jan 2024 to Jan 2025',
+        start: '2024-01',
+        end: '2025-01',
+        place: 'Addis Ababa, on-site',
+        points: [
+            'Designed, configured and maintained smart card systems for national ID, ATM and access control projects.',
+            'Ran system setup, calibration and maintenance of the personalization machines that print and encode chip cards.',
+            'Implemented secure data handling, encryption and database synchronisation.',
+            'Worked to ISO/IEC 7816 and EMV standards with government and banking clients.',
+        ],
+    },
+    {
         role: 'Full Stack, Cloud & DevOps Engineer',
         org: 'Freelance',
-        period: 'Jan 2023 to 2025',
-        start: '2023-01',
-        end: '2025',
+        period: 'May 2022 to Dec 2023',
+        start: '2022-05',
+        end: '2023-12',
         place: 'Remote',
         points: [
             'Designed, built and deployed full-stack applications for clients in several industries (MERN and PERN), from scoping to production launch.',
