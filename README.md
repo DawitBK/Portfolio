@@ -1,6 +1,6 @@
 # Dawit Bayou Kassie: portfolio
 
-Personal portfolio of a solutions architect and full-stack engineer. A single-page React app with light and dark themes that follow the system setting, a keyboard command palette, an interactive delivery lifecycle, a filterable skills explorer and a sandbox demo login for the live systems.
+Personal portfolio of a senior full-stack engineer and solutions architect. A single-page React app with light and dark themes that follow the system setting, a keyboard command palette, an interactive delivery lifecycle, a filterable skills explorer and a sandbox demo login for the live systems.
 
 Live: [dawitbkportfolio.vercel.app](https://dawitbkportfolio.vercel.app)
 
