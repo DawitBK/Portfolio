@@ -32,7 +32,7 @@ export const proof = [
     { value: '6', label: 'developers trained in a modern TypeScript stack and agentic development' },
     { value: '4', label: 'open-source applications on one shared stack' },
     { value: '2', label: 'fixes merged into Sequelize and NestJS Config' },
-    { value: '4+', label: 'years shipping production systems' },
+    { value: '4', label: 'years shipping production systems' },
 ];
 
 export const sections = {
@@ -371,8 +371,8 @@ export const experience = [
     {
         role: 'Full Stack, Cloud & DevOps Engineer',
         org: 'Freelance',
-        period: 'May 2022 to Dec 2023',
-        start: '2022-05',
+        period: 'Dec 2022 to Dec 2023',
+        start: '2022-12',
         end: '2023-12',
         place: 'Remote',
         points: [
